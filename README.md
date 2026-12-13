@@ -2,7 +2,9 @@
 
 An AI-powered web application that detects phishing websites using machine learning, built with Python and Flask. The user submits a URL and the system analyses it and reports whether it is **safe** or **phishing**, with an explanation of the result.
 
-Semester Project, KFUEIT
+> Semester Project, KFUEIT
+
+---
 
 ## Table of Contents
 1. [Features](#features)
@@ -14,6 +16,8 @@ Semester Project, KFUEIT
 7. [Testing Examples](#testing-examples)
 8. [Troubleshooting](#troubleshooting)
 9. [Developed By](#developed-by)
+
+---
 
 ## Features
 - **URL scanning:** detects phishing URLs using a trained Random Forest model
@@ -148,7 +152,7 @@ These are fake example patterns for testing only. **Do not open them in a browse
 Roll No: INFT242101039
 Khwaja Fareed University of Engineering and Information Technology (KFUEIT)
 GitHub: https://github.com/Amna-shafique-01
-LinkedIn:
+LinkedIn: `YOUR-LINKEDIN-LINK`
 
 *Signed: Amna Shafique, December 2026*
 
