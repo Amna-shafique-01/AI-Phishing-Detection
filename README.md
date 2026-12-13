@@ -148,7 +148,7 @@ These are fake example patterns for testing only. **Do not open them in a browse
 Roll No: INFT242101039
 Khwaja Fareed University of Engineering and Information Technology (KFUEIT)
 GitHub: https://github.com/Amna-shafique-01
-LinkedIn: `YOUR-LINKEDIN-LINK`
+LinkedIn:
 
 *Signed: Amna Shafique, December 2026*
 
