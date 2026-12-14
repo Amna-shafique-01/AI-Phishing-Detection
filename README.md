@@ -4,7 +4,11 @@ An AI-powered web application that detects phishing websites using machine learn
 
 > Semester Project, KFUEIT
 
----
+## Project Documentation
+
+The complete project documentation is available in PDF format.
+
+📄 [Download PhishVision Project Documentation (PDF)](docs/PhishVision_Project_Documentation.pdf)
 
 ## Table of Contents
 1. [Features](#features)
@@ -17,7 +21,7 @@ An AI-powered web application that detects phishing websites using machine learn
 8. [Troubleshooting](#troubleshooting)
 9. [Developed By](#developed-by)
 
----
+
 
 ## Features
 - **URL scanning:** detects phishing URLs using a trained Random Forest model
@@ -152,7 +156,7 @@ These are fake example patterns for testing only. **Do not open them in a browse
 Roll No: INFT242101039
 Khwaja Fareed University of Engineering and Information Technology (KFUEIT)
 GitHub: https://github.com/Amna-shafique-01
-LinkedIn: `YOUR-LINKEDIN-LINK`
+LinkedIn: `https://www.linkedin.com/in/amna-shafique-812335456?utm_source=share_via&utm_content=profile&utm_medium=member_android`
 
 *Signed: Amna Shafique, December 2026*
 
